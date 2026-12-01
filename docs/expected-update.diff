@@ -1,0 +1,44 @@
+diff --git a/example-vault/wiki/concepts/query-coverage.md b/example-vault/wiki/concepts/query-coverage.md
+index e1e85b5..7fd48b0 100644
+--- a/example-vault/wiki/concepts/query-coverage.md
++++ b/example-vault/wiki/concepts/query-coverage.md
+@@ -10,3 +10,7 @@
+ 狀態描述本次結果。請開啟來源核對內容及適用範圍。
+ 
+ - [工作台使用指南摘要](../sources/workbench-guide.md)
++
++## 範例驗收回饋
++
++對於只有原始紀錄直接記載的問題，若本次回答只引用 Raw，預期標示 `raw_only`。可用精確識別碼查找，並在預覽中核對標題、輸入及觀察，再決定是否補錄。此觀察限於此示範案例與已連線的 Vault。[原文預覽測試摘要](../sources/coverage-probe.md)
+diff --git a/example-vault/wiki/index.md b/example-vault/wiki/index.md
+index a857dc2..8907994 100644
+--- a/example-vault/wiki/index.md
++++ b/example-vault/wiki/index.md
+@@ -7,3 +7,4 @@
+ - [工作台 Project 實錄](outputs/workbench-project.md)
+ - [查詢與補錄操作指南](outputs/query-and-ingest-guide.md)
+ - [維護紀錄](log.md)
++- [原文預覽測試摘要](sources/coverage-probe.md)
+diff --git a/example-vault/wiki/log.md b/example-vault/wiki/log.md
+index 8451ed9..0d03985 100644
+--- a/example-vault/wiki/log.md
++++ b/example-vault/wiki/log.md
+@@ -3,3 +3,7 @@
+ ## [2026-12-01] setup | 建立範例 Vault
+ 
+ 建立既有工作流摘要、概念與案例閱讀路徑。
++
++## [2026-12-01] ingest | 原文預覽測試回饋
++
++新增[測試摘要](sources/coverage-probe.md)，並修訂[查詢涵蓋狀態](concepts/query-coverage.md)。
+diff --git a/example-vault/wiki/sources/coverage-probe.md b/example-vault/wiki/sources/coverage-probe.md
+new file mode 100644
+index 0000000..f98588b
+--- /dev/null
++++ b/example-vault/wiki/sources/coverage-probe.md
+@@ -0,0 +1,5 @@
++# 原文預覽測試摘要
++
++自編測試素材。以精確識別碼命中後開啟原文，示範觀察為預覽顯示紀錄標題、輸入及結果。適用於已連線的範例 Vault，實際操作結果應另行核對。
++
++[原始紀錄](../../raw/fixtures/coverage-probe.md)
